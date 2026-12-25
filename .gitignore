@@ -1,0 +1,7 @@
+*.obj
+*.pdb
+*.ilk
+.vs/
+__pycache__/
+installation.log
+uninstallation.log
